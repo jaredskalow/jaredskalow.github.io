@@ -5,7 +5,7 @@ about:
   template: trestles
   links:
     - text: CV
-      href: kalow_cv2.pdf
+      href: Kalow_Jared_CV_1102.pdf
 ---
 
 ::: column-page
@@ -19,7 +19,7 @@ My research has been supported by the National Science Foundation, the MIT Cente
 
 Prior to MIT, I worked in international development in Bangladesh and Washington, DC. I received an undergraduate degree in Public Policy Analysis and Anthropology from Pomona College.
 
-[CV](kalow_cv2.pdf)
+[CV](Kalow_Jared_CV_1102.pdf)
 
 ## Publications
 
