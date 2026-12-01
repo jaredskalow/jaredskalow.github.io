@@ -5,7 +5,7 @@ about:
   template: trestles
   links:
     - text: CV
-      href: Kalow_Jared_CV_1102.pdf
+      href: Kalow_Jared_CV_1106.pdf
 ---
 
 ::: column-page
@@ -19,7 +19,7 @@ My research has been supported by the National Science Foundation, the MIT Cente
 
 Prior to MIT, I worked in international development in Bangladesh and Washington, DC. I received an undergraduate degree in Public Policy Analysis and Anthropology from Pomona College.
 
-[CV](Kalow_Jared_CV_1102.pdf)
+[CV](Kalow_Jared_CV_1106.pdf)
 
 ## Publications
 
@@ -96,6 +96,8 @@ Prior to MIT, I worked in international development in Bangladesh and Washington
 - Registration Mismatch in African Democracies (with Marco Castradori)
 
 ## Teaching
+
+- 17.802: Quantitative Research Methods II: Causal Inference, Spring 2027
 
 - 17.30/11.003J: Making Public Policy (TA), Fall 2026
 
